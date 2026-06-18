@@ -1,0 +1,48 @@
+{
+  "name": "contextshield",
+  "version": "1.0.0",
+  "description": "Before you paste code into an LLM, contextshield finds secrets, huge noise, broken context order, and outputs the optimal prompt pack.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "contextshield": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --clean --minify --shims",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "setup-examples": "node scripts/setup-examples.js"
+  },
+  "keywords": [
+    "llm",
+    "context",
+    "prompt",
+    "prompt-pack",
+    "token-budget",
+    "secret-scanner",
+    "devtools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^15.0.0",
+    "fast-glob": "^3.3.3",
+    "ignore": "^7.0.5",
+    "js-tiktoken": "^1.0.21",
+    "mime-types": "^3.0.2",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/mime-types": "^3.0.1",
+    "@types/node": "^25.9.3",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
+  }
+}

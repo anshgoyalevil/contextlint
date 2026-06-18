@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+
+# Compilation outputs
+dist/
+
+# Test/Example playgrounds
+examples/
+temp-test-scanner/
+
+# Generated prompt pack outputs
+contextshield-prompt.md
+
+# Log files
+*.log
+
+.npmrc
